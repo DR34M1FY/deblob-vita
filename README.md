@@ -21,6 +21,21 @@ crashes and frame drops. Bug reports and help are welcome. Use the Issues tab an
   Install it with **ShaRKBR33D**.
 
 **Strongly recommended**
+
+## Recommended overclock settings
+
+de Blob runs best with an overclock plugin (for example PSVshell). Recommended settings:
+
+| Clock | Recommended | Normal | What it does |
+| --- | --- | --- | --- |
+| CPU | **500 MHz** | 333 MHz | Game logic, physics and preparing each frame. The most important one: the game is limited by the CPU, and first-time shaders are prepared faster. |
+| GPU (ES4) | **222 MHz** | 111 MHz | Draws the picture. |
+| BUS | **222 MHz** | 222 MHz | Memory speed between the chips and RAM. |
+| XBAR | **166 MHz** | 111 MHz | The internal connection between the parts of the chip. |
+
+- All FPS numbers in this README were measured with these settings.
+- Higher clocks use more battery and make the Vita warmer. If you get low-battery warnings early or the Vita gets hot, set the CPU to 444 MHz or play plugged in.
+
 - **A CPU overclock plugin set to 500 MHz** (for example PSVshell). The game is tested at 500 MHz and runs much slower
   at the default clock.
 
