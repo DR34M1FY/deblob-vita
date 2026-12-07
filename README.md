@@ -76,9 +76,9 @@ All ten story levels can be played from start to finish.
 | 2 | Uptown | ✅ Yes | 20–30 | |
 | 3 | Downtown | ✅ Yes | 30–50 | |
 | 4 | The Chroma Dam | ✅ Yes | 30–45 | |
-| 5 | Guggentraz Island | ✅ Yes | — | |
+| 5 | Guggentraz Island | ✅ Yes | 25-45 | |
 | 6 | The Docklands | ✅ Yes | Smooth | |
-| 7 | Hanging Gardens | ✅ Yes | — | Wind-zone crash fixed |
+| 7 | Hanging Gardens | ✅ Yes | 20-45| Wind-zone crash fixed |
 | 8 | Chroma City Fun Park | ✅ Yes | 33–36 | End-of-level crash fixed |
 | 9 | Ministry of Ink | ✅ Yes | Smooth | |
 | 10 | Lake Raydia | ✅ Yes | 30–45 | Final level; the boss fight is the slowest part (25–30) |
