@@ -66,13 +66,25 @@ Create these text files in `ux0:data/deblob/`. For files that take a value, put 
 | `nomips.txt` | Turns mipmaps off. |
 | `nomovies.txt` | Turns movies off. It is created automatically if the game ends during a movie twice. |
 
-## Known issues
+## Level status
 
-- The menu "Press Start" / options sound is silent.
-- Collectibles have no colour.
-- Some purple spots can remain on buildings.
-- Frame rate is about 20–50 fps, with short freezes when entering new areas.
-- Only Last Resort has been tested much so far.
+All ten story levels can be played from start to finish.
+
+| # | Level | Playable to the end | FPS (busy areas) | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | Last Resort | ✅ Yes | 25–40 | |
+| 2 | Uptown | ✅ Yes | 20–30 | |
+| 3 | Downtown | ✅ Yes | 30–50 | |
+| 4 | The Chroma Dam | ✅ Yes | 30–45 | |
+| 5 | Guggentraz Island | ✅ Yes | — | |
+| 6 | The Docklands | ✅ Yes | Smooth | |
+| 7 | Hanging Gardens | ✅ Yes | — | Wind-zone crash fixed |
+| 8 | Chroma City Fun Park | ✅ Yes | 33–36 | End-of-level crash fixed |
+| 9 | Ministry of Ink | ✅ Yes | Smooth | |
+| 10 | Lake Raydia | ✅ Yes | 30–45 | Final level; the boss fight is the slowest part (25–30) |
+
+- FPS was measured with a 500 MHz overclock, after the first time through (the first time is slower while shaders are prepared, see Known issues).
+- Reports from full play-throughs of the story are very welcome.
 
 ## Logs and crash reports
 
